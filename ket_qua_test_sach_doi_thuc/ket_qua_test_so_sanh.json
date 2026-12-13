@@ -1,0 +1,78 @@
+{
+  "yolo11n_v10_adamw": {
+    "label": "YOLO11n v10",
+    "weights": "d:\\CV\\ket_qua_yolo11n_v10_adamw\\weights\\best.pt",
+    "size_mb": 5.23,
+    "official_test_box": {
+      "mAP50": 0.27051,
+      "mAP50_95": 0.08558,
+      "precision": 0.3763,
+      "recall": 0.37618,
+      "f1": 0.37624
+    },
+    "frame_conf_035": {
+      "conf": 0.35,
+      "TP": 933,
+      "FN": 705,
+      "FP": 34,
+      "TN": 58,
+      "precision": 0.96484,
+      "recall": 0.5696,
+      "f1": 0.71631,
+      "FPR": 0.36957
+    },
+    "frame_conf_valid_opt": {
+      "conf": 0.33,
+      "TP": 996,
+      "FN": 642,
+      "FP": 38,
+      "TN": 54,
+      "precision": 0.96325,
+      "recall": 0.60806,
+      "f1": 0.74551,
+      "FPR": 0.41304
+    },
+    "speed_batch1": {
+      "fps": 69.64,
+      "ms_per_img": 14.36
+    }
+  },
+  "rtdetr_l_v10_adamw": {
+    "label": "RT-DETR-l v10",
+    "weights": "d:\\CV\\ket_qua_rtdetr_l_v10_adamw\\weights\\best.pt",
+    "size_mb": 63.15,
+    "official_test_box": {
+      "mAP50": 0.34069,
+      "mAP50_95": 0.13601,
+      "precision": 0.55181,
+      "recall": 0.3827,
+      "f1": 0.45196
+    },
+    "frame_conf_035": {
+      "conf": 0.35,
+      "TP": 1145,
+      "FN": 493,
+      "FP": 55,
+      "TN": 37,
+      "precision": 0.95417,
+      "recall": 0.69902,
+      "f1": 0.80691,
+      "FPR": 0.59783
+    },
+    "frame_conf_valid_opt": {
+      "conf": 0.45,
+      "TP": 1066,
+      "FN": 572,
+      "FP": 50,
+      "TN": 42,
+      "precision": 0.9552,
+      "recall": 0.65079,
+      "f1": 0.77415,
+      "FPR": 0.54348
+    },
+    "speed_batch1": {
+      "fps": 17.42,
+      "ms_per_img": 57.42
+    }
+  }
+}

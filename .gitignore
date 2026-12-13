@@ -1,0 +1,47 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datasets & raw videos (store externally via Roboflow / Drive / Kaggle)
+dataset_v9_cross_scene/
+dataset_v10_cross_scene/
+dataset_v10_cross_scene.zip
+packs_by_video/
+vid/
+ext_test_videos/
+*.zip
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Large model checkpoints (attach RT-DETR-l best.pt via GitHub Releases)
+**/weights/last.pt
+ket_qua_rtdetr_l_v10_adamw/weights/best.pt
+ket_qua_yolo11n_v9_100ep/weights/best.pt
+
+# Local review DB & TensorBoard logs
+tb_logs/
+dataset_audit/fast_review/*.sqlite3
+ket_qua_test_*/data_local_test.yaml
+
+# Reports & LaTeX build artifacts
+docs/
+*.pdf
+*.tex
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

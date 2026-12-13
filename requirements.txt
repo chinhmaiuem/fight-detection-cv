@@ -1,0 +1,17 @@
+# Core deep learning & computer vision
+# For CUDA GPU acceleration (recommended), install PyTorch first from:
+#   https://pytorch.org/get-started/locally/
+# Example: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+torch>=2.5.0
+torchvision>=0.20.0
+ultralytics>=8.3.0
+opencv-python>=4.10.0
+numpy>=1.26.0
+pillow>=10.0.0
+pyyaml>=6.0.0
+
+# Demo UI, plotting, video H.264 transcoding & TensorBoard export
+streamlit>=1.40.0
+matplotlib>=3.9.0
+imageio-ffmpeg>=0.5.1
+tensorboard>=2.18.0

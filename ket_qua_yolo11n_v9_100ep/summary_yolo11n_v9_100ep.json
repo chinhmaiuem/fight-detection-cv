@@ -1,0 +1,27 @@
+{
+  "model": "YOLO11n",
+  "dataset": "dataset_v9_cross_scene",
+  "epochs_completed": 100,
+  "best_mAP50_95_epoch": 29,
+  "best_mAP50_epoch": 29,
+  "best_f1_epoch": 29,
+  "min_val_total_loss_epoch": 1,
+  "min_val_box_loss_epoch": 29,
+  "min_val_cls_loss_epoch": 1,
+  "loss_spike_epochs": [
+    3
+  ],
+  "spike_threshold": 0.67292,
+  "official_valid_best_pt": {
+    "mAP50": 0.78168,
+    "mAP50_95": 0.56633,
+    "precision": 0.79298,
+    "recall": 0.70142
+  },
+  "saved_plots": [
+    "/content/drive/MyDrive/CV_Fight/runs_v9/yolo11n_v9_100ep/analysis_plots/01_loss_curves_and_noise.png",
+    "/content/drive/MyDrive/CV_Fight/runs_v9/yolo11n_v9_100ep/analysis_plots/02_overfitting_gap_and_residuals.png",
+    "/content/drive/MyDrive/CV_Fight/runs_v9/yolo11n_v9_100ep/analysis_plots/03_metrics_evaluation_100ep.png",
+    "/content/drive/MyDrive/CV_Fight/runs_v9/yolo11n_v9_100ep/analysis_plots/04_best_valid_curves_collage.png"
+  ]
+}

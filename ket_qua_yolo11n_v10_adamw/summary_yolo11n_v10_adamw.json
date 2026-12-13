@@ -1,0 +1,19 @@
+{
+  "model": "yolo11n.pt",
+  "run_name": "yolo11n_v10_adamw",
+  "dataset": "dataset_v10_cross_scene",
+  "epochs_completed": 31,
+  "best_mAP50_95_epoch": 16,
+  "best_mAP50_epoch": 16,
+  "min_val_total_loss_epoch": 16,
+  "loss_spike_epochs": [
+    4,
+    7
+  ],
+  "official_valid_best_pt": {
+    "mAP50": 0.78081,
+    "mAP50_95": 0.5197,
+    "precision": 0.73076,
+    "recall": 0.73062
+  }
+}

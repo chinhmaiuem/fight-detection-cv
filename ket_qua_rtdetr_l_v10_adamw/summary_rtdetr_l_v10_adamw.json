@@ -1,0 +1,18 @@
+{
+  "model": "rtdetr-l.pt",
+  "run_name": "rtdetr_l_v10_adamw",
+  "dataset": "dataset_v10_cross_scene",
+  "epochs_completed": 27,
+  "best_mAP50_95_epoch": 12,
+  "best_mAP50_epoch": 12,
+  "min_val_total_loss_epoch": 12,
+  "loss_spike_epochs": [
+    1
+  ],
+  "official_valid_best_pt": {
+    "mAP50": 0.76147,
+    "mAP50_95": 0.55819,
+    "precision": 0.79253,
+    "recall": 0.68727
+  }
+}
