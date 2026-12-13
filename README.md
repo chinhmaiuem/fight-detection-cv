@@ -137,7 +137,7 @@ streamlit run app_demo.py
 # 3. Run CLI temporal inference on a video
 python detect_video_temporal.py --source path/to/video.mp4 --weights ket_qua_yolo11n_v10_adamw/weights/best.pt --conf 0.35 --window 8 --min-votes 4 --stride 2
 ```
-
+- **Download RT-DETR-l v10 weights (`best.pt`, 63.15 MB):** [Download from GitHub Releases](https://github.com/chinhmaiuem/fight-detection-cv/releases/download/v1.0/best.pt) and place at `ket_qua_rtdetr_l_v10_adamw/weights/best.pt`.
 ---
 
 ## 7. Current Limitations & Roadmap (Work in Progress)
